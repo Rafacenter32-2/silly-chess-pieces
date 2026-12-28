@@ -1,0 +1,51 @@
+/* ==UserStyle==
+@name           silly lichess pieces
+@namespace      github.com/Rafacenter32-2/silly-chess-pieces
+@version        1.0.0
+@description   An silly custom lichess piece theme
+@author         Rafacenter
+==/UserStyle== */
+
+@-moz-document domain("lichess.org") {
+    piece{
+        background-size: auto 75% !important;
+        background-position: center center !important;
+        background-repeat: no-repeat !important;
+    }
+    piece.white.pawn{
+            background-image:url("https://github.com/Rafacenter32-2/silly-chess-pieces/blob/main/normal/white%20pawn.png?raw=true") !important
+    }
+    piece.black.pawn{
+            background-image:url("https://github.com/Rafacenter32-2/silly-chess-pieces/blob/main/normal/black%20pawn.png?raw=true") !important
+    }
+    piece.white.king{
+            background-image:url("https://github.com/Rafacenter32-2/silly-chess-pieces/blob/main/normal/white%20king.png?raw=true") !important
+    }
+    piece.black.king{
+            background-image:url("https://github.com/Rafacenter32-2/silly-chess-pieces/blob/main/normal/black%20king.png?raw=true") !important
+    }
+    piece.white.queen{
+            background-image:url("https://github.com/Rafacenter32-2/silly-chess-pieces/blob/main/normal/white%20queen.png?raw=true") !important
+    }
+    piece.black.queen{
+            background-image:url("https://github.com/Rafacenter32-2/silly-chess-pieces/blob/main/normal/black%20queen.png?raw=true") !important
+    }
+    piece.white.rook{
+            background-image:url("https://github.com/Rafacenter32-2/silly-chess-pieces/blob/main/normal/white%20rook.png?raw=true") !important
+    }
+    piece.black.rook{
+            background-image:url("https://github.com/Rafacenter32-2/silly-chess-pieces/blob/main/normal/black%20rook.png?raw=true") !important
+    }
+    piece.white.knight{
+            background-image:url("https://github.com/Rafacenter32-2/silly-chess-pieces/blob/main/normal/white%20knight.png?raw=true") !important
+    }
+    piece.black.knight{
+            background-image:url("https://github.com/Rafacenter32-2/silly-chess-pieces/blob/main/normal/black%20knight.png?raw=true") !important
+    }
+    piece.white.bishop{
+            background-image:url("https://github.com/Rafacenter32-2/silly-chess-pieces/blob/main/normal/white%20bishop.png?raw=true") !important
+    }
+    piece.black.bishop{
+            background-image:url("https://github.com/Rafacenter32-2/silly-chess-pieces/blob/main/normal/black%20bishop.png?raw=true") !important
+    }
+}
